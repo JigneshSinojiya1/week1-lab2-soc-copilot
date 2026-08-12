@@ -1,0 +1,23 @@
+{
+  "id": "355311",
+  "parent_id": "fa796c",
+  "messages": [
+    {
+      "role": "user",
+      "content": "02:47 EST Sarah Chen Tier-1: Opening alert NG-2027-1142 \u2014 2.4GB egress from finance-ws-12 to 198.51.100.88."
+    },
+    {
+      "role": "assistant",
+      "content": "SIEM shows badge swipe for j.patel at 02:31 on floor 14. Leading hypotheses: insider threat vs external APT using stolen creds."
+    },
+    {
+      "role": "user",
+      "content": "Hypothesis B: capture memory image of finance-ws-12."
+    },
+    {
+      "role": "assistant",
+      "content": "Memory image hash sha256:aa11bb22cc33dd44 captured."
+    }
+  ],
+  "summary": ""
+}

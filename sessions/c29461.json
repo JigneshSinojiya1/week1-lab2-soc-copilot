@@ -1,0 +1,15 @@
+{
+  "id": "c29461",
+  "parent_id": null,
+  "messages": [
+    {
+      "role": "user",
+      "content": "Status for day-shift handoff?"
+    },
+    {
+      "role": "assistant",
+      "content": "Awaiting HR confirmation and malware sandbox detonation."
+    }
+  ],
+  "summary": "# Investigation Summary: NG-2027-1142\n\n## DECISIONS:\n- Collected memory image from finance-ws-12\n- Quarantined host finance-ws-12 via EDR\n- Opened legal hold L-2027-44\n- Applied deny rule for firewall egress to 198.51.100.88\n\n## FACTS:\n- Memory image hash: sha256:aa11bb22cc33dd44\n- Evidence stored in evidence locker\n- Mailbox under legal hold: j.patel@northgate.com\n- Legal hold ID: L-2027-44\n- Suspicious egress destination: 198.51.100.88\n- Egress traffic ceased after 03:05 following deny rule application\n- Affected host: finance-ws-12\n\n## OPEN:\n- Determination of data exfiltration scope and duration prior to firewall rule enforcement\n- Assessment of what data may have been transmitted to 198.51.100.88 before 03:05\n- Analysis of memory image (sha256:aa11bb22cc33dd44) for malware/compromise indicators\n- Investigation of user j.patel@northgate.com involvement and email communications\n- Identification of initial compromise vector on finance-ws-12"
+}
